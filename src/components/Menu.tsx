@@ -1,4 +1,5 @@
 import * as Clipboard from 'expo-clipboard';
+import * as Crypto from 'expo-crypto';
 import { useState } from 'react';
 import { Text, TextInput, TouchableOpacity, View } from 'react-native';
 import { styles } from './MenuStyles';
@@ -7,17 +8,26 @@ export function Menu() {
 
   const [password, setPassword] = useState('');
 
-  function generatePassword() {
-    const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%&*';
-    let newPassword = '';
+ function generatePassword() {
+  const characters =
+    'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%&*';
 
-    for (let i = 0; i < 12; i++) {
-      const randomIndex = Math.floor(Math.random() * characters.length);
-      newPassword += characters[randomIndex];
+  let newPassword = '';
+
+  while (newPassword.length < 12) {
+    const randomBytes = Crypto.getRandomValues(new Uint8Array(12));
+
+    for (const byte of randomBytes) {
+      if (byte >= 210) continue;
+
+      newPassword += characters[byte % characters.length];
+
+      if (newPassword.length === 12) break;
     }
-
-    setPassword(newPassword);
   }
+
+  setPassword(newPassword);
+}
 
   async function copyPassword() {
     if (password) {
