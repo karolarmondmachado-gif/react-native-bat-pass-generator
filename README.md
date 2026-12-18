@@ -1,56 +1,62 @@
-# Welcome to your Expo app 👋
+# 🦇 Bat Pass Generator
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A password generator developed with React Native, Expo and TypeScript, inspired by Batman's visual identity.
 
-## Get started
+This project was developed as part of the DIO React Native course, combining programming, cybersecurity fundamentals and UI design.
 
-1. Install dependencies
+## 🚀 Features
 
-   ```bash
-   npm install
-   ```
+- Automatic generation of 12-character passwords.
+- Cryptographically secure random generation with Expo Crypto.
+- One-click password copying.
+- Custom Batman-inspired visual identity.
+- Cross-platform development with Expo.
 
-2. Start the app
+## 💻 Technologies
 
-   ```bash
-   npx expo start
-   ```
+- React Native
+- TypeScript
+- Expo
+- Expo Router
+- Expo Crypto
+- Expo Clipboard
+- Git & GitHub
 
-In the output, you'll find options to open the app in a
+## ▶️ Getting Started
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Install the dependencies:
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Start the application:
 
-### Other setup steps
+```bash
+npx expo start
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Press `w` to open the application in your browser.
 
-## Learn more
+## 📚 Learning Outcomes
 
-To learn more about developing your project with Expo, look at the following resources:
+- Component-based architecture.
+- State management with React Hooks.
+- Event handling and asynchronous functions.
+- Secure random password generation.
+- Asset management and interface styling.
+- Version control with Git and GitHub.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🧪 Testing
 
-## Join the community
+Password generation and clipboard functionality were successfully tested in the web environment. Native mobile testing is pending.
 
-Join our community of developers creating universal apps.
+## 🔗 Original Project
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Inspired by the practical challenge provided by [Felipe Aguiar — DIO](https://github.com/felipeAguiarCode/react-native-bat-pass-generator).
+
+## 👩‍💻 Developer
+
+Developed by Karoline Armond.
+
+Exploring the intersection of technology, creativity and innovation.
